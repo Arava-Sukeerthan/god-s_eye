@@ -1,0 +1,14 @@
+venv/
+venv310/
+.venv/
+
+__pycache__/
+*.pyc
+
+Model_Weights/
+*.pt
+*.pth
+
+.env
+.vscode/
+.idea/
